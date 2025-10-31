@@ -11,7 +11,7 @@ const Hero: React.FC = () => {
         />
         <div>
           <h1 className="text-3xl font-bold mb-1">Biswajit Sarkar</h1>
-          <p className="text-[#a8b3c1] mb-4">a 19, cracked engineer.</p>
+          <p className="text-[#a8b3c1] mb-4">a 19 engineer.</p>
         </div>
       </div>
     </section>
